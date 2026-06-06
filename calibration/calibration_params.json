@@ -1,0 +1,40 @@
+{
+    "camera_matrix": [
+        [
+            3713.7208889303975,
+            0.0,
+            448.8974136875294
+        ],
+        [
+            0.0,
+            3714.2570586200773,
+            363.402407551452
+        ],
+        [
+            0.0,
+            0.0,
+            1.0
+        ]
+    ],
+    "dist_coeffs": [
+        [
+            1.831445034015807,
+            -0.21221824637503273,
+            -0.011072755817851316,
+            -0.0009482291763942953,
+            -0.01688466762659054
+        ]
+    ],
+    "image_size": [
+        890,
+        760
+    ],
+    "reprojection_error": 0.05615,
+    "valid_images_count": 20,
+    "square_size_mm": 25.0,
+    "checkerboard_inner_corners": [
+        9,
+        7
+    ],
+    "note": "Calibration from synthetic images augmented from single real photo"
+}
