@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "counts": {
+    "train": 49,
+    "val": 14,
+    "test": 7
+  }
+}

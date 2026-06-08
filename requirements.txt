@@ -1,6 +1,9 @@
-opencv-python==4.9.0.80
-opencv-contrib-python==4.9.0.80
+opencv-python>=4.13.0.92
+opencv-contrib-python>=4.13.0.92
 numpy
 matplotlib
 Pillow
 tqdm
+torch
+torchvision
+pycocotools
